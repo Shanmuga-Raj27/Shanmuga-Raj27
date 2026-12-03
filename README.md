@@ -3,7 +3,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Shanmugaraj+%F0%9F%91%8B;Python+Developer+%7C+AI+Backend+Developer;Building+AI-Powered+Applications;FastAPI+%2B+Gemini+AI+%2B+PostgreSQL;Exploring+Generative+AI+%26+Backend+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Shanmugaraj+%F0%9F%91%8B;Python+Developer+%7C+AI+Backend+Developer;Building+AI-Powered+Applications;FastAPI+%2B+Gemini+AI+%2B+SQL;Exploring+Generative+AI+%26+Backend+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,8 +21,8 @@
 class Shanmugaraj:
     name = "Shanmugaraj R"
     location = "Tamil Nadu, India 🇮🇳"
-    degree = "M.Sc. Data Science (Pursuing)"
-    College = "SASTRA University"
+    degree = "M.Sc. Data Science (online, Pursuing)"
+    college = "SASTRA University"
 
     stack = [
         "Python", "FastAPI", "REST APIs",
@@ -146,7 +146,7 @@ class Shanmugaraj:
 | Degree | Institution | University | Year | Status |
 |--------|-------------|------------|------|--------|
 | B.Sc. Computer Science | Adhiparasakthi College of Arts & Science | Thiruvalluvar University | 2023–2026 | Graduated |
-| M.Sc. Data Science (Online) | SASTRA University | SASTRA University | 2026–2028 | Pursuing |
+| M.Sc. Data Science | SASTRA University | SASTRA University | 2026–2028 | Pursuing |
 
 </div>
 
