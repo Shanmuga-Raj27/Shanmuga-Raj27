@@ -99,7 +99,9 @@ class Shanmugaraj:
 
 ## 🚀 Projects
 
-### 1. Swan Drive | **Python · FastAPI · React (MUI) · Gemini AI · PostgreSQL · Qdrant · Redis · AWS**
+### 1. Swan Drive 
+
+**Python · FastAPI · React (MUI) · Gemini AI · PostgreSQL · Qdrant · Redis · AWS**
 
 - Developed an open-source AI-powered document workspace for AWS S3 file storage, organization, semantic search, and conversational Q&A across multiple file formats.
 - Built a RAG pipeline using Gemini AI, Qdrant, and PostgreSQL to retrieve relevant document content and generate citation-backed answers.
@@ -110,7 +112,9 @@ class Shanmugaraj:
 
 🌐 [Live Application](https://swandrive.me) | 💻 [GitHub Repository](https://github.com/Shanmuga-Raj27/swan-drive)
 
-### 2. ChatWeb AI | **Python · Gemini AI · DDGS · Trafilatura · Streamlit**
+### 2. ChatWeb AI 
+
+**Python · Gemini AI · DDGS · Trafilatura · Streamlit**
 
 - Developed a web search-focused AI assistant that generates responses using the latest online information.
 - Built a Gemini-powered agent with manual tool calling and a multi-hop RAG workflow, selecting DDGS for live web search and Trafilatura for webpage extraction.
